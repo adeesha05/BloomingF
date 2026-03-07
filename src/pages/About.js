@@ -6,7 +6,7 @@ function About() {
     <div className="about-page">
       {/* Hero Image */}
       <section className="about-hero">
-        <img src="/Images/main2.jpg" alt="Our florist shop" />
+        <img src="/Images/bunch3.jpg" alt="Our florist shop" />
         <div className="about-hero-overlay">
           <h1>Our Story</h1>
         </div>

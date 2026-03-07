@@ -10,7 +10,7 @@ function Header() {
     <header className="header">
       <div className="header-container">
         <Link to="/" className="logo">
-          <img src="/Images/logo.webp" alt="Blooming Logo" />
+          BloomingFlora
         </Link>
         
         <nav className={`nav ${isMenuOpen ? 'nav-open' : ''}`}>
@@ -22,18 +22,12 @@ function Header() {
         </nav>
 
         <div className="header-icons">
-          <button className="icon-btn" aria-label="Search">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-              <circle cx="11" cy="11" r="8"></circle>
-              <path d="m21 21-4.35-4.35"></path>
-            </svg>
-          </button>
-          <button className="icon-btn" aria-label="Account">
+          <Link to="/account" className="icon-btn" aria-label="Account">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
               <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
               <circle cx="12" cy="7" r="4"></circle>
             </svg>
-          </button>
+          </Link>
           <Link to="/cart" className="icon-btn cart-icon">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
               <circle cx="9" cy="21" r="1"></circle>

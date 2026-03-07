@@ -69,7 +69,7 @@ function Contact() {
               </svg>
             </div>
             <h3>Phone</h3>
-            <p className="info-large">(555) 123-4567</p>
+            <p className="info-large">+94 11 123-4567</p>
             <p className="info-small">Mon-Sat: 8 AM - 8 PM</p>
           </div>
 
@@ -93,8 +93,8 @@ function Contact() {
               </svg>
             </div>
             <h3>Address</h3>
-            <p className="info-large">123 Flower Street</p>
-            <p className="info-small">Garden City, NY 11530</p>
+            <p className="info-large">45 Galle Road</p>
+            <p className="info-small">Colombo, Sri Lanka</p>
           </div>
         </section>
 
@@ -104,7 +104,7 @@ function Contact() {
           <div className="map-container">
             <iframe
               title="Blooming Florist Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.184133389882!2d-73.63625968459418!3d40.728513979327!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c27e8d8f5b5b5b%3A0x5b5b5b5b5b5b5b5b!2sGarden%20City%2C%20NY!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.798167!2d79.848679!3d6.927079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2592b6a55a0b1%3A0x2b2b2b2b2b2b2b2b!2s45%20Galle%20Road%2C%20Colombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
               width="100%"
               height="400"
               style={{ border: 0 }}
